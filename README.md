@@ -33,6 +33,12 @@ Quickbite-food-ordering-system/
 │   ├── script.js
 │   └── style.css
 │
+├── screenshots/
+│   ├── home.png
+│   ├── menu.png
+│   ├── cart.png
+│   └── admin.png
+│
 ├── data.json
 ├── server.js
 ├── package.json
@@ -40,43 +46,66 @@ Quickbite-food-ordering-system/
 └── README.md
 ```
 
-## ⚙️ Installation & Setup
+## 📸 Screenshots
 
-1. Clone the repository:
+### 🏠 Home Page
+![Home Page](screenshots/home.png)
 
-```bash
+### 🍕 Menu Page
+![Menu Page](screenshots/menu.png)
+
+### 🛒 Cart Page
+![Cart Page](screenshots/cart.png)
+
+### 👨‍💻 Admin
+![Admin Page](screenshots/admin.png)
+
+⚙️ Installation & Setup
+
+1. Clone the Repository
+
 git clone https://github.com/zuhaiftikhar12-code/Quickbite-food-ordering-system.git
-```
 
-2. Open the project folder:
+2. Open the Project Folder
 
-```bash
 cd Quickbite-food-ordering-system
-```
 
-3. Install dependencies:
+3. Install Dependencies
 
-```bash
 npm install
-```
 
-4. Start the application:
+4. Start the Application
 
-```bash
 node server.js
-```
 
-5. Open your browser and visit:
+5. Open in Browser
 
-```text
+Visit:
+
 http://localhost:3000
-```
 
-*Note: If your server uses a different port, open the port configured in server.js.*
+Note: If your server uses a different port, open the port configured in server.js.
 
-## 🎯 Project Purpose
+🎯 Project Purpose
 
 Quickbite is developed as a food ordering system project to demonstrate frontend development, backend integration, and basic order management using Node.js and Express.js.
 
+🔮 Future Improvements
 
----
+User login and registration
+
+Online payment integration
+
+Order tracking system
+
+Improved admin dashboard
+
+Database integration
+
+📄 License
+
+This project is developed for educational purposes.
+
+⭐ If you like this project, don't forget to give it a star on GitHub!
+
+Thank you for visiting Quickbite! 🍔
