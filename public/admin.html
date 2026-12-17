@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>QuickBite Admin</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=DM+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav><a class="brand" href="index.html">QuickBite Admin</a><a href="index.html">Customer view</a></nav>
+  <main>
+    <section class="panel">
+      <h2>Admin login</h2>
+      <div class="row">
+        <input id="key" type="password" placeholder="Admin password" aria-label="Admin password">
+        <button id="login">Log in</button>
+      </div>
+    </section>
+    <div class="stats">
+      <div class="card">Total orders<strong id="statTotal">–</strong></div>
+      <div class="card">Active orders<strong id="statActive">–</strong></div>
+      <div class="card">Delivered sales<strong id="statSales">–</strong></div>
+    </div>
+    <div class="dash">
+      <section>
+        <h2>Orders</h2>
+        <div id="orders"><p class="muted">Log in to see orders.</p></div>
+      </section>
+      <aside>
+        <section class="panel">
+          <h2>Add food item</h2>
+          <form id="add">
+            <label>Name<input name="name" required></label>
+            <label>Category<input name="category" required></label>
+            <label>Price (Rs.)<input name="price" type="number" min="1" required></label>
+            <label>Item picture
+              <input id="itemImage" name="image" type="file" accept="image/png,image/jpeg,image/webp,image/gif" required>
+            </label>
+            <img id="imagePreview" alt="Selected item preview" hidden style="width:100%;max-height:180px;object-fit:cover;border-radius:12px;margin:0 0 14px">
+            <small class="muted">Choose a photo from your computer (max 5 MB).</small>
+            <button>Add item</button>
+          </form>
+        </section>
+        <section class="panel">
+          <h2>Menu items</h2>
+          <div id="items"><p class="muted">Log in to manage items.</p></div>
+        </section>
+      </aside>
+    </div>
+  </main>
+  <script src="common.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>

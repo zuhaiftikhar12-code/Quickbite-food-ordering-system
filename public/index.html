@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>QuickBite | Food Delivery</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=DM+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <a class="brand" href="index.html">QuickBite</a>
+    <div class="links">
+      <a href="#menuSection">Menu</a>
+      <a href="#cartSection">Cart <b id="cartCount">0</b></a>
+      <a href="#trackSection">Track</a>
+      <a href="admin.html">Admin</a>
+    </div>
+  </nav>
+  <section class="hero">
+    <div>
+      <h1>Delicious Food, Delivered To Your Door!</h1>
+      <p>Burgers, pizza, biryani and cold drinks. Order in a minute, pay cash when it arrives.</p>
+      <a class="btn" href="#menuSection">Order Now</a>
+    </div>
+    <div class="art">
+      <img id="heroImg" alt="A juicy burger">
+      <img id="heroPizza" class="bubble one" alt="Pizza">
+      <img id="heroFries" class="bubble two" alt="French fries">
+    </div>
+  </section>
+  <main>
+    <section id="menuSection">
+      <h2>Our menu</h2>
+      <div id="filters"></div>
+      <div id="menu" class="grid"></div>
+    </section>
+    <div class="columns">
+      <section id="cartSection" class="panel">
+        <h2>Your cart</h2>
+        <div id="cart"></div>
+      </section>
+      <section class="panel">
+        <h2>Checkout</h2>
+        <form id="checkout">
+          <label>Name<input name="name" placeholder="Your full name" required></label>
+          <label>Address<input name="address" placeholder="House, street, city" required></label>
+          <label>Phone<input name="phone" type="tel" placeholder="03001234567" required></label>
+          <button class="btn">Place order</button>
+        </form>
+      </section>
+    </div>
+    <section id="trackSection" class="panel">
+      <h2>Track your order</h2>
+      <div class="row">
+        <input id="trackId" placeholder="Order ID" aria-label="Order ID">
+        <button id="trackBtn" class="btn">Track</button>
+      </div>
+      <p id="status"></p>
+    </section>
+  </main>
+  <footer>QuickBite. Cash on delivery.</footer>
+  <script src="common.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
