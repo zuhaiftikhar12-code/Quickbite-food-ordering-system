@@ -61,7 +61,7 @@ It includes:
 - UML Activity Diagram
 - System design and documentation details
 
-📘 **[View QuickBite Project Documentation](docs/QuickBite_Documentation.docx)**
+📘 **[View QuickBite Project Documentation](docs/QuickBite_Documentation.pdf)**
 
 ## 📸 Screenshots
 
