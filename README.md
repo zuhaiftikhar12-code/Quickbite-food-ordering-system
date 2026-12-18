@@ -67,19 +67,19 @@ It includes:
 
 ### 🏠 Home Page
 
-[Home Page](screenshots/home.png)
+![Home Page](screenshots/home.png)
 
 ### 🍕 Menu Page
 
-[Menu Page](screenshots/menu.png)
+![Menu Page](screenshots/menu.png)
 
 ### 🛒 Cart Page
 
-[Cart Page](screenshots/cart.png)
+![Cart Page](screenshots/cart.png)
 
 ### 👨‍💻 Admin Page
 
-[Admin Page](screenshots/admin.png)
+![Admin Page](screenshots/admin.png)
 
 ## ⚙️ Installation & Setup
 
